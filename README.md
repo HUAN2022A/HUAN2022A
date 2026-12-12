@@ -5,8 +5,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=580&lines=LLM+Agent+Engineering+%C2%B7+AIOps+Research;Merged%3A+CrewAI+%C2%B7+LangChain+%C2%B7+RAGFlow+%C2%B7+DSPy;Production-minded+agents%2C+real+systems" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=0969DA&center=true&vCenter=true&width=580&lines=LLM+Agent+Engineering+%C2%B7+AIOps+Research;Merged%3A+CrewAI+%C2%B7+LangChain+%C2%B7+RAGFlow+%C2%B7+DSPy;Production-minded+agents%2C+real+systems" alt="LLM Agent Engineering · AIOps Research · Merged: CrewAI / LangChain / RAGFlow / DSPy · Production-minded agents, real systems" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=LLM+Agent+Engineering+%C2%B7+AIOps+Research;Merged%3A+LangChain+%C2%B7+RAGFlow+%C2%B7+OpenSandbox+%C2%B7+CrewAI;Production-minded+agents%2C+real+systems" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=0969DA&center=true&vCenter=true&width=640&lines=LLM+Agent+Engineering+%C2%B7+AIOps+Research;Merged%3A+LangChain+%C2%B7+RAGFlow+%C2%B7+OpenSandbox+%C2%B7+CrewAI;Production-minded+agents%2C+real+systems" alt="LLM Agent Engineering · AIOps Research · Merged: LangChain / RAGFlow / OpenSandbox / CrewAI · Production-minded agents, real systems" />
   </picture>
 </div>
 
@@ -14,19 +14,18 @@
 
 Hi, I'm **Huan** 👋 — I'm from Henan, China.
 
-I'm a first-year master's student in Electronic Information at Beijing University of Posts and Telecommunications (BUPT).
-
-I'm currently working on LLM agent engineering, optical network AIOps, and MR digital twins.
-
-<div align="center">
-  <img src="assets/hero.svg" width="640" alt="i love bupt" />
-</div>
+I'm a master's student in Electronic Information at Beijing University of Posts and Telecommunications (BUPT), currently working on **LLM agent engineering**, **optical network AIOps**, and **MR digital twins**.
 
 | Domain | Tools (by usage frequency) |
 |:--|:--|
 | **Agent Engineering** | ![Python](https://img.shields.io/badge/Python-1f6feb?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-1f6feb?style=flat-square&logo=pytorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-1f6feb?style=flat-square&logo=fastapi&logoColor=white) |
 | **Optical Networks & XR** | ![C#](https://img.shields.io/badge/C%23-1f6feb?style=flat-square&logo=csharp&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-1f6feb?style=flat-square&logo=unity&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-1f6feb?style=flat-square&logo=cplusplus&logoColor=white) |
 | **Frontend & Toolchain** | ![TypeScript](https://img.shields.io/badge/TypeScript-1f6feb?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1f6feb?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-1f6feb?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1f6feb?style=flat-square&logo=githubactions&logoColor=white) |
+
+### ⚡ Engineering · Agent Systems & DevTools
+
+- [**agy-autodl-panel**](https://github.com/HUAN2022A/agy-autodl-panel) — Zero-dependency AutoDL GPU compute control panel for Antigravity Sidecar, standalone local Web UI, and VS Code / Cursor: real-time SSH VRAM / GPU / temperature / RAM telemetry, one-click GPU or CPU power management, automated queue grabbing, and live inventory filtering with zero LLM token cost.
+- [**agent-learning-lab**](https://github.com/HUAN2022A/agent-learning-lab) — Progressive engineering lab for production-minded LLM agents: OpenAI chat, Pydantic structured outputs, tool calling, bounded agent loops, RAG, memory, LangGraph workflows, and FastAPI services, backed by full CI (`ruff` · `mypy` · `pytest`).
 
 ### 🔬 Research · AIOps for Optical Networks
 
@@ -40,19 +39,18 @@ Building a closed loop of **full-optical sensing → intelligent diagnosis → d
 
 An end-to-end workflow for **bid documents**: tender parsing → point-by-point response → machine checking → final export:
 
-- [**bid-skills**](https://github.com/HUAN2022A/bid-skills) — A skill family for technical proposal writing: tender document in, compliant technical proposal .docx out; a scoring-point ledger runs through parsing → outlining → rewriting → checking → export, so no scoring point is ever silently missed.
-- [**Bid-AgentMate**](https://github.com/HUAN2022A/Bid-AgentMate) — Intelligent proposal-writing platform: productizing bid-skills into an independent FastAPI + React application (in development).
+- [**bid-skills**](https://github.com/HUAN2022A/bid-skills) — A skill family for technical proposal writing: tender document in, compliant technical proposal `.docx` out; a scoring-point ledger runs through parsing → outlining → rewriting → checking → export, so no scoring point is ever silently missed.
+- [**Bid-AgentMate**](https://github.com/HUAN2022A/Bid-AgentMate) — Intelligent proposal-writing platform productizing `bid-skills` into a FastAPI + React + TypeScript web application for end-to-end tender parsing, compliance checking, and `.docx` generation.
 - [**bid-analyzer**](https://github.com/HUAN2022A/bid-analyzer) — Standalone tender-analysis tool: extracts scoring criteria, qualification / technical / commercial requirements, and disqualification clauses, then generates a Word analysis report automatically.
 
-### 📊 Stats
+### 🌍 Selected Open-Source Contributions
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=HUAN2022A&hide_border=true&background=0d1117&ring=58a6ff&fire=2ea043&currStreakLabel=58a6ff&dates=c9d1d9" />
-    <img width="70%" src="https://streak-stats.demolab.com?user=HUAN2022A&hide_border=true&background=f6f8fa&ring=0969da&fire=cf222e&currStreakLabel=0969da&dates=1f2328" alt="GitHub streak stats of HUAN2022A" />
-  </picture>
-</div>
+- [**langchain-ai/langchain#39174**](https://github.com/langchain-ai/langchain/pull/39174) — `fix(core): stop StructuredPrompt from mutating caller kwargs`
+- [**infiniflow/ragflow#17669**](https://github.com/infiniflow/ragflow/pull/17669) · [**#19370**](https://github.com/infiniflow/ragflow/pull/19370) — PaddleOCR service connectivity verification in DeepDoc & OpenAI-compatible ASR provider fix
+- [**opensandbox-group/OpenSandbox#1829**](https://github.com/opensandbox-group/OpenSandbox/pull/1829) · [**#1830**](https://github.com/opensandbox-group/OpenSandbox/pull/1830) — Native argv passthrough in CLI & endpoint readiness polling in Python SDK `Sandbox.create()`
+- [**tigerless-labs/agent-memory#36**](https://github.com/tigerless-labs/agent-memory/pull/36) — Serialize decision ledger appends through the store lock
 
+### 📊 Activity
 
 <div align="center">
   <picture>
@@ -60,11 +58,6 @@ An end-to-end workflow for **bid documents**: tender parsing → point-by-point 
     <img width="95%" src="https://raw.githubusercontent.com/HUAN2022A/HUAN2022A/profile-3d-contrib/profile-green-animate.svg" alt="3D isometric contribution graph of HUAN2022A" />
   </picture>
 </div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HUAN2022A/HUAN2022A/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/HUAN2022A/HUAN2022A/output/github-contribution-grid-snake.svg" alt="contribution snake animation" width="100%" />
-</picture>
 
 ---
 
